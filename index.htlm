@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Website</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #111;
+      color: white;
+      text-align: center;
+    }
+
+    header {
+      padding: 30px 15px;
+      background: #222;
+    }
+
+    h1 {
+      font-size: 40px;
+      margin: 10px;
+    }
+
+    p {
+      color: #ccc;
+      font-size: 18px;
+    }
+
+    button {
+      padding: 14px 30px;
+      border: none;
+      border-radius: 10px;
+      font-size: 18px;
+      cursor: pointer;
+      margin-top: 20px;
+    }
+
+    .box {
+      margin: 30px auto;
+      padding: 25px;
+      max-width: 400px;
+      background: #222;
+      border-radius: 15px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <h1>My Website 🚀</h1>
+    <p>Welcome to my first website</p>
+  </header>
+
+  <div class="box">
+    <h2>Welcome 👋</h2>
+    <p>Website successfully created!</p>
+
+    <button onclick="showMessage()">Click Me</button>
+  </div>
+
+  <script>
+    function showMessage() {
+      alert("Hello! Website is working 😎");
+    }
+  </script>
+
+</body>
+</html>
